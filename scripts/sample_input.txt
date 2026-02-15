@@ -1,0 +1,20 @@
+--- PAGE 1 ---
+User: Vorrei creare un'applicazione per la gestione della conoscenza.
+Deve permettere di importare chat da ChatGPT e organizzarle.
+
+ChatGPT: Sembra un progetto interessante! Puoi usare React per il frontend.
+Ti consiglio di strutturare l'applicazione con una Inbox per le nuove chat e una Library per la conoscenza estratta.
+
+--- PAGE 2 ---
+User: Come posso gestire lo stato globale?
+
+ChatGPT: Per lo stato globale in React, una ottima soluzione è Zustand.
+È leggero, non richiede boilerplate eccessivo e si integra bene con i componenti funzionali.
+Ecco un esempio di store:
+const useStore = create(set => ({ ... }))
+
+User: Ottimo, procediamo con questa architettura.
+--- PAGE 3 ---
+User: Generami un nome per il progetto.
+
+ChatGPT: Che ne dici di "AI-Refinery"? Suggerisce l'idea di raffinare i dati grezzi dell'IA in conoscenza preziosa.

@@ -1,0 +1,66 @@
+{
+  "inbox": [
+    {
+      "id": "e713543f",
+      "title": "Vorrei creare un'applicazione ...",
+      "date": "2026-01-05",
+      "time": "15:57",
+      "preview": "Vorrei creare un'applicazione per la gestione della conoscenza.\nDeve permettere di importare chat da...",
+      "model": "ChatGPT",
+      "provider": "OpenAI",
+      "fullText": "--- PAGE 1 ---\nUser: Vorrei creare un'applicazione per la gestione della conoscenza.\nDeve permettere di importare chat da ChatGPT e organizzarle.\n\nChatGPT: Sembra un progetto interessante! Puoi usare React per il frontend.\nTi consiglio di strutturare l'applicazione con una Inbox per le nuove chat e una Library per la conoscenza estratta.\n\n--- PAGE 2 ---\nUser: Come posso gestire lo stato globale?\n\nChatGPT: Per lo stato globale in React, una ottima soluzione è Zustand.\nÈ leggero, non richiede boilerplate eccessivo e si integra bene con i componenti funzionali.\nEcco un esempio di store:\nconst useStore = create(set => ({ ... }))\n\nUser: Ottimo, procediamo con questa architettura.\n--- PAGE 3 ---\nUser: Generami un nome per il progetto.\n\nChatGPT: Che ne dici di \"AI-Refinery\"? Suggerisce l'idea di raffinare i dati grezzi dell'IA in conoscenza preziosa.\n",
+      "tags": [
+        "Imported",
+        "Auto-Ingest"
+      ],
+      "suggestedProject": null,
+      "messages": [
+        {
+          "id": "88c95d95",
+          "role": "user",
+          "content": "Vorrei creare un'applicazione per la gestione della conoscenza.\nDeve permettere di importare chat da ChatGPT e organizzarle.",
+          "model": null
+        },
+        {
+          "id": "becb04c8",
+          "role": "assistant",
+          "content": "Sembra un progetto interessante! Puoi usare React per il frontend.\nTi consiglio di strutturare l'applicazione con una Inbox per le nuove chat e una Library per la conoscenza estratta.",
+          "model": "ChatGPT"
+        },
+        {
+          "id": "8cc354b3",
+          "role": "user",
+          "content": "Come posso gestire lo stato globale?",
+          "model": null
+        },
+        {
+          "id": "56cdf840",
+          "role": "assistant",
+          "content": "Per lo stato globale in React, una ottima soluzione è Zustand.\nÈ leggero, non richiede boilerplate eccessivo e si integra bene con i componenti funzionali.\nEcco un esempio di store:\nconst useStore = create(set => ({ ... }))",
+          "model": "ChatGPT"
+        },
+        {
+          "id": "2f120f12",
+          "role": "user",
+          "content": "Ottimo, procediamo con questa architettura.",
+          "model": null
+        },
+        {
+          "id": "67ff504a",
+          "role": "user",
+          "content": "Generami un nome per il progetto.",
+          "model": null
+        },
+        {
+          "id": "24799351",
+          "role": "assistant",
+          "content": "Che ne dici di \"AI-Refinery\"? Suggerisce l'idea di raffinare i dati grezzi dell'IA in conoscenza preziosa.",
+          "model": "ChatGPT"
+        }
+      ],
+      "status": "inbox"
+    }
+  ],
+  "processed": [],
+  "atoms": []
+}

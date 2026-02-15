@@ -1,0 +1,56 @@
+[
+  {
+    "id": "07090cee",
+    "title": ": Ciao, come stai?",
+    "date": "2026-01-06",
+    "time": "01:47",
+    "preview": ": Ciao, come stai?...",
+    "model": "GPT-4",
+    "provider": "OpenAI",
+    "fullText": "User: Ciao, come stai?\nChatGPT: Ciao! Sono un'intelligenza artificiale, quindi non ho sentimenti, ma sono qui per aiutarti.\nTu come stai?\nUser: Sto cercando di testare il mio script di importazione PDF.\nChatGPT: Ottimo! Sembra un test interessante. Se hai bisogno di generare del testo di esempio,\nsono a disposizione.\nUser: Grazie. Generami una lista di 3 ingredienti per una torta.\nChatGPT: Certamente:\n1. Farina\n2. Zucchero\n3. Uova\n",
+    "tags": [
+      "Imported",
+      "PDF"
+    ],
+    "suggestedProject": "Uncategorized",
+    "messages": [
+      {
+        "id": "9ef2e989",
+        "role": "user",
+        "content": ": Ciao, come stai?",
+        "model": null
+      },
+      {
+        "id": "9d87b289",
+        "role": "assistant",
+        "content": ": Ciao! Sono un'intelligenza artificiale, quindi non ho sentimenti, ma sono qui per aiutarti.\nTu come stai?",
+        "model": "GPT-4"
+      },
+      {
+        "id": "fea9af88",
+        "role": "user",
+        "content": ": Sto cercando di testare il mio script di importazione PDF.",
+        "model": null
+      },
+      {
+        "id": "a898ec5d",
+        "role": "assistant",
+        "content": ": Ottimo! Sembra un test interessante. Se hai bisogno di generare del testo di esempio,\nsono a disposizione.",
+        "model": "GPT-4"
+      },
+      {
+        "id": "e6395fae",
+        "role": "user",
+        "content": ": Grazie. Generami una lista di 3 ingredienti per una torta.",
+        "model": null
+      },
+      {
+        "id": "4095c77a",
+        "role": "assistant",
+        "content": ": Certamente:\n1. Farina\n2. Zucchero\n3. Uova",
+        "model": "GPT-4"
+      }
+    ],
+    "status": "inbox"
+  }
+]
